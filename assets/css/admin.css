@@ -1,0 +1,26 @@
+/* Rebiz Invoice Bridge — admin settings page */
+.rebiz-ib-wrap{max-width:1100px}
+.rebiz-ib-hero{background:#fff;border:1px solid #dcdcde;border-left:4px solid #2271b1;padding:18px 20px;margin:18px 0 0;border-radius:4px}
+.rebiz-ib-card{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:16px 20px;margin:16px 0}
+.rebiz-ib-card h2{margin-top:0}
+.rebiz-ib-section-desc{color:#646970;margin-top:-4px}
+.rebiz-ib-status{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.rebiz-ib-badge{display:inline-block;border-radius:999px;padding:5px 12px;background:#f0f0f1;font-size:13px}
+.rebiz-ib-ok{background:#edfaef;color:#0a6b20}
+.rebiz-ib-warn{background:#fcf3db;color:#7a4d00}
+.rebiz-ib-tip{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;border-radius:50%;background:#2271b1;color:#fff;font-size:11px;font-weight:700;position:relative;cursor:help;vertical-align:middle}
+.rebiz-ib-tip-text{display:none;position:absolute;z-index:9999;left:22px;top:-8px;min-width:240px;max-width:320px;background:#1d2327;color:#fff;padding:9px 10px;border-radius:4px;font-weight:400;line-height:1.35;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.rebiz-ib-tip:hover .rebiz-ib-tip-text,.rebiz-ib-tip:focus .rebiz-ib-tip-text{display:block}
+.form-table th{width:260px}
+nav.nav-tab-wrapper{margin-bottom:0}
+.rebiz-ib-tab-pro{color:#b45309 !important;font-weight:600}
+.rebiz-ib-upgrade-card{border-left:4px solid #f59e0b}
+.rebiz-ib-pro-preview{opacity:.72;border-style:dashed}
+.rebiz-ib-pro-preview .form-table th{color:#646970}
+.rebiz-ib-pro-badge{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;background:#fef3c7;color:#92400e;font-size:12px;font-weight:600;vertical-align:middle}
+.rebiz-ib-muted{color:#8c8f94}
+.rebiz-ib-compare-table{border-collapse:collapse;width:100%;max-width:600px;margin-top:16px}
+.rebiz-ib-compare-table th,.rebiz-ib-compare-table td{padding:8px 12px;border:1px solid #dcdcde;text-align:center}
+.rebiz-ib-wrap .rebiz-ib-card .form-table{margin-top:0}
+.rebiz-ib-compare-table th{background:#f6f7f7}
+.rebiz-ib-compare-table td:first-child{text-align:left}
